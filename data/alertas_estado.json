@@ -25,8 +25,8 @@
   },
   "EFA": {
     "estado": "MANTENER",
-    "fecha": "2026-12-24",
-    "precio": 100.62000274658203,
-    "dias_en_estado": 501
+    "fecha": "2026-12-23",
+    "precio": 99.75,
+    "dias_en_estado": 500
   }
 }
